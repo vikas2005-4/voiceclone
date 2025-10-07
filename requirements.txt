@@ -1,0 +1,9 @@
+Flask
+numpy
+librosa
+soundfile
+scikit-learn  # For simple Emotion Detection ML models (e.g., SVM, Random Forest)
+scipy         # Often required as a dependency for scientific libraries
+torchaudio    # Dependency for PyTorch-based audio models
+torch         # The PyTorch deep learning framework
+TTS           # The coqui-ai/TTS library for voice cloning and synthesisFlask
